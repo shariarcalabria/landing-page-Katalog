@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog Perangkat</title>
+    <link rel="stylesheet" href="dist/css/style.css" />
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- icon -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="home">
+    <div class="grain"></div>
+
+    <!-- nav -->
+    <div class="navbar" id="navbar">
+      <div class="container">
+        <div class="container-box">
+          <div class="logo">
+            <h1>Katalog<span>.</span></h1>
+          </div>
+          <ul class="menu">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#produk">Produk Kami</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- hero -->
+    <div class="hero">
+      <div class="container">
+        <div class="hero-box">
+          <div class="box reveal">
+            <div class="eyebrow mono">KATALOG PERANGKAT 2026</div>
+            <h1>Lengkapi Laptopmu<br />dengan <em>Perangkat</em> Pilihan</h1>
+            <p>
+              Keyboard, mouse, monitor, dan headset yang teruji kualitasnya —
+              dipilih untuk menemani produktivitas dan gaya bermainmu setiap
+              hari.
+            </p>
+            <a href="#produk" class="btn"
+              >Lihat Produk Kami <i class="ri-arrow-right-line"></i
+            ></a>
+            <div class="stat-strip mono">
+              <div class="stat"><b>1000+</b>unit terjual</div>
+              <div class="stat"><b>4.8/5</b>rating pembeli</div>
+              <div class="stat"><b>100%</b>produk original</div>
+            </div>
+          </div>
+          <div class="box reveal">
+            <div class="device-wrap">
+              <svg class="trace-svg" viewBox="0 0 400 400">
+                <path d="M60,60 C120,60 130,150 200,150" />
+                <path d="M340,90 C280,90 270,160 200,160" />
+                <path d="M50,330 C130,330 140,220 200,210" />
+                <path d="M360,300 C280,300 270,230 200,220" />
+              </svg>
+              <div class="device"></div>
+              <div class="chip c1"><i class="ri-keyboard-fill"></i></div>
+              <div class="chip c2"><i class="ri-mouse-fill"></i></div>
+              <div class="chip c3"><i class="ri-headphone-fill"></i></div>
+              <div class="chip c4"><i class="ri-tv-2-fill"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- layanan -->
+    <div class="layanan" id="layanan">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow mono">KENAPA PILIH KAMI</div>
+          <h2>Dibangun untuk Kepercayaanmu</h2>
+        </div>
+        <div class="layanan-box">
+          <div class="box reveal">
+            <i class="ri-star-fill"></i>
+            <h2>Produk Original</h2>
+            <p>
+              Setiap unit bersertifikat resmi dari distributor, bebas dari
+              produk tiruan dan rekondisi.
+            </p>
+          </div>
+          <div class="box reveal">
+            <i class="ri-price-tag-3-fill"></i>
+            <h2>Harga Terjangkau</h2>
+            <p>
+              Kami memangkas biaya perantara agar kamu mendapat harga terbaik
+              tanpa mengorbankan kualitas.
+            </p>
+          </div>
+          <div class="box reveal">
+            <i class="ri-shopping-cart-fill"></i>
+            <h2>Terjual 1000+ Unit</h2>
+            <p>
+              Dipercaya ribuan pelanggan di seluruh Indonesia dengan rating
+              kepuasan yang konsisten tinggi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- produk -->
+    <div class="produk" id="produk">
+      <div class="container">
+        <div class="produk-box">
+          <div class="section-head reveal">
+            <div class="eyebrow mono">KATALOG</div>
+            <h2>Pilih Perangkatmu</h2>
+          </div>
+          <ul class="reveal">
+            <li class="tombol">All Produk</li>
+            <li>Keyboard</li>
+            <li>Mouse</li>
+            <li>Monitor</li>
+            <li>Headset</li>
+          </ul>
+
+          <div class="produk-list">
+            <div class="produk-card reveal" data-filter="headset">
+              <div class="icon-tile"><i class="ri-headphone-fill"></i></div>
+              <h3>Headset Pro X1</h3>
+              <span>Surround • Mic Noise Cancel</span>
+            </div>
+            <div class="produk-card reveal" data-filter="keyboard">
+              <div class="icon-tile"><i class="ri-keyboard-fill"></i></div>
+              <h3>Keyboard Mekanik K1</h3>
+              <span>RGB • Hot-swap Switch</span>
+            </div>
+            <div class="produk-card reveal" data-filter="mouse">
+              <div class="icon-tile"><i class="ri-mouse-fill"></i></div>
+              <h3>Mouse Wireless M1</h3>
+              <span>Sensor 16000 DPI</span>
+            </div>
+            <div class="produk-card reveal" data-filter="monitor">
+              <div class="icon-tile"><i class="ri-tv-2-fill"></i></div>
+              <h3>Monitor UltraView 27"</h3>
+              <span>QHD • 144Hz</span>
+            </div>
+            <div class="produk-card reveal" data-filter="keyboard">
+              <div class="icon-tile"><i class="ri-keyboard-fill"></i></div>
+              <h3>Keyboard Slim K2</h3>
+              <span>Low Profile • Bluetooth</span>
+            </div>
+            <div class="produk-card reveal" data-filter="mouse">
+              <div class="icon-tile"><i class="ri-mouse-fill"></i></div>
+              <h3>Mouse Gaming M2</h3>
+              <span>RGB • 6 Tombol Custom</span>
+            </div>
+            <div class="produk-card reveal" data-filter="monitor">
+              <div class="icon-tile"><i class="ri-tv-2-fill"></i></div>
+              <h3>Monitor Slim 24"</h3>
+              <span>Full HD • IPS Panel</span>
+            </div>
+            <div class="produk-card reveal" data-filter="keyboard">
+              <div class="icon-tile"><i class="ri-keyboard-fill"></i></div>
+              <h3>Keyboard Compact K3</h3>
+              <span>75% Layout • USB-C</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer -->
+    <div class="footer" id="kontak">
+      <div class="container">
+        <p>
+          &copy; Copyright 2026 by <span>Shariar Calabria</span>. All Right
+          Reserved.
+        </p>
+        <div class="socials">
+          <i class="ri-whatsapp-fill"></i>
+          <i class="ri-facebook-circle-fill"></i>
+          <i class="ri-twitter-fill"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer end -->
+
+    <script src="dist/js/script.js"></script>
+  </body>
+</html>
